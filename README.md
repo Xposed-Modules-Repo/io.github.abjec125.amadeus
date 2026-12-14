@@ -14,5 +14,3 @@
 2. 在 LSPosed 管理器中启用模块，勾选所需作用域（system、桌面、SystemUI、设置等）。
 3. 按提示重启作用域。
 
-## 版本
-当前发布版本从源码仓库的 Release 同步，tag 格式为 versionCode-versionName。
